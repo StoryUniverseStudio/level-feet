@@ -1,0 +1,30 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.4.0/asset.schema.json",
+  "schema": 1,
+  "name": "level-feet",
+  "title": "Level feet",
+  "description": "A Blender effect that cuts slanted furniture legs off flat, where they meet the floor.",
+  "version": "1.0.0",
+  "type": "effect",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/level-feet",
+  "tags": ["chair", "cut", "effect", "furniture", "leg", "table"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {
+        "name": "Level feet",
+        "kind": "node_group",
+        "file": "Level feet.blend",
+        "settings": [
+          {
+            "name": "Assembly",
+            "type": "object",
+            "description": "An object that stands on the floor. Whatever is lower than it is cut off flat, along the piece's own Z axis"
+          }
+        ]
+      }
+    ]
+  }
+}
